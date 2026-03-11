@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧩Tabuleiro Encantado</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🎮Tabuleiro Encantado</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#categorias">Categorias</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="_carrinho.html">Carrinho</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="overlay"></div>
+        <div class="container banner-content">
+            <h2>Descubra o Mundo dos Jogos de Tabuleiro</h2>
+            <p>Encontre os melhores jogos para alugar e se divertir com amigos e família!</p>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre a nossa loja</h2>
+            <p>Bem-vindo ao <strong>Tabuleiro Encantado</strong>, o lugar ideal para alugar e experimentar os melhores jogos de tabuleiro. Nosso objetivo é proporcionar momentos de diversão, conexão e aventura para você e sua família. Temos uma vasta seleção de jogos que atendem todos os gostos, desde os mais estratégicos até os mais descontraídos. Explore nossos produtos e descubra o jogo perfeito para o seu próximo encontro!</p>
+        </div>
+    </section>
+
+    <section id="destaques" class="destaques">
+        <div class="container">
+            <h2>Jogos em Destaque</h2>
+            <div class="produtos">
+                <div class="produto">
+                    <img src="imagens/jogo de aventura.jpg" alt="Jogo de Tabuleiro 1">
+                    <h3>Jogo de Aventura</h3>
+                    <p class="preco">A partir de <span>R$10</span></p>
+                    <a href="aventura.html" aria-label="Saiba mais sobre o Jogo de Aventura">Saiba Mais</a>
+                </div>
+                <div class="produto">
+                    <img src="imagens/jogo medieval.webp" alt="Jogo de Tabuleiro 2">
+                    <h3>Estratégia Medieval</h3>
+                    <p class="preco">A partir de <span>R$10</span></p>
+                    <a href="medieval.html" aria-label="Saiba mais sobre Estratégia Medieval">Saiba Mais</a>
+                </div>
+                <div class="produto">
+                    <img src="imagens/jogos de carta.jpg" alt="Jogo de Tabuleiro 3">
+                    <h3>Jogo de Cartas</h3>
+                    <p class="preco">A partir de <span>R$5,49</span></p>
+                    <a href="cartas.html" aria-label="Saiba mais sobre o Jogo de Cartas">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categorias" class="categorias">
+        <div class="container">
+            <h2>Categorias de Jogos</h2>
+            <div class="categorias-lista">
+                <div class="categoria">
+                    <h3>Aventura</h3>
+                    <p>Explore mundos fantásticos e desbrave aventuras emocionantes.</p>
+                    <a href="categoria-aventura.html" aria-label="Ver jogos da categoria Aventura">Ver Jogos</a>
+                </div>
+                <div class="categoria">
+                    <h3>Estratégia</h3>
+                    <p>Desafie sua mente e coloque suas habilidades à prova.</p>
+                    <a href="categoria-estrategia.html" aria-label="Ver jogos da categoria Estratégia">Ver Jogos</a>
+                </div>
+                <div class="categoria">
+                    <h3>Cartas</h3>
+                    <p>Divirta-se com jogos de cartas e outros desafios rápidos.</p>
+                    <a href="categoria-cartas.html" aria-label="Ver jogos da categoria Cartas">Ver Jogos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section><div class="contato-container">
+        <h2>Fale conosco!</h2>
+        <form action="#" method="post" class="form-contato" aria-labelledby="contato">
+            <div class="form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required aria-required="true">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Seu email" required aria-required="true">
+            </div>
+            <div class="form-group">
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem..." required aria-required="true"></textarea>
+            </div>
+            <button type="submit" aria-label="Enviar formulário">Enviar</button>
+        </form>
+    </div>
+</section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-info">
+                <p>© 2025 Tabuleiro Encantado - Todos os direitos reservados.</p>
+                <p>Rua Exemplo, 123 - Bairro - Cidade, Estado</p>
+                <p>Horário de Funcionamento: Segunda a Sexta, das 9h às 18h</p>
+            </div>
+            <div class="footer-contact">
+                <p><strong>Contato:</strong></p>
+                <p>Email: contato@tabuleiroencantado.com.br</p>
+                <p>Telefone: (11) 98765-4321</p>
+                <p><a href="https://www.instagram.com/tabuleiro._encantado?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Ver no instagram</a></p>
+            </div>
+        </div>
+    </footer>
+    
+
+</body>
+</html>

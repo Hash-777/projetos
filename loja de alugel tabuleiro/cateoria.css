@@ -1,0 +1,224 @@
+/* Importação de fontes */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container padrão */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #333;
+    padding: 20px 0;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    margin-left: 20px;
+    transition: transform 0.3s ease;
+}
+
+.header .logo h1:hover {
+    transform: scale(1.1); /* Efeito de aumentar o logo */
+}
+
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #f1c40f;
+}
+
+.banner {
+    position: relative;
+    background-color: #2f2f2f;
+    padding: 50px 0;
+    color: white;
+    text-align: center;
+}
+
+.banner .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content h2 {
+    font-size: 2.5rem;
+}
+
+.banner-content p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.banner-content button {
+    padding: 15px 30px;
+    background-color: #f1c40f;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.banner-content button:hover {
+    background-color: #e67e22;
+}
+
+/* ====== SEÇÕES ====== */
+.descricao, .tipo-jogo {
+    background: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.descricao h2, .tipo-jogo h2 {
+    font-size: 2em;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.descricao p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+.descricao ul {
+    list-style: none;
+}
+
+.descricao ul li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+/* ====== JOGOS ====== */
+.lista-jogos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.jogo {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+.jogo img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.jogo h3 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.jogo p {
+    font-size: 1em;
+    color: #555;
+}
+
+.jogo a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.jogo a:hover {
+    background: #f1c40f;
+    color: #2c3e50;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+.footer a {
+    color: #f1c40f;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .lista-jogos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .banner h2 {
+        font-size: 2em;
+    }
+
+    .banner p {
+        font-size: 1em;
+    }
+}

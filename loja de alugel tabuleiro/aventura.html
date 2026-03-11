@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos de Aventura</title>
+    <link rel="stylesheet" href="jogos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🎲 Tabuleiro Encantado</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="aventura.html">Aventura</a></li>
+                    <li><a href="medieval.html">Estratégia Medieval</a></li>
+                    <li><a href="cartas.html">Cartas</a></li>
+                    <li><a href="_carrinho.html">Carrinho</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="categoria-jogos">
+        <div class="container">
+            <h2>Jogos de Aventura</h2>
+            <div class="lista-jogos">
+                <div class="jogo">
+                    <span class="disponivel">Disponível</span>
+                    <img src="imagens/imagens dos jogos/aventuras dos baloes.png" alt="Jogo de Aventura 1">
+                    <h3>Aventura dos Balões</h3>
+                    <p>🎲 2-5 jogadores | ⏳ 60 minutos</p>
+                    <p class="preco">R$35,00</p>
+                    <a href="aventura_adp.html" class="botao-alugar">Alugar</a>
+                    <button onclick="addToCart('Aventura dos Balões', 35)">Adicionar ao Carrinho</button>
+                </div>
+                <div class="jogo">
+                    <span class="disponivel">Disponível</span>
+                    <img src="imagens/imagens dos jogos/aventura na selva.jpg" alt="Jogo de Aventura 2">
+                    <h3>Aventura na Selva</h3>
+                    <p>🎲 2-4 jogadores | ⏳ 45 minutos</p>
+                    <p class="preco">R$45,00</p>
+                    <a href="aventura_ans.html" class="botao-alugar">Alugar</a>
+                    <button onclick="addToCart('Aventura Na Selva', 45)">Adicionar ao Carrinho</button>
+
+                </div>
+                <div class="jogo">
+                    <span class="disponivel">Disponível</span>
+                    <img src="imagens/imagens dos jogos/aventura na ilha.png" alt="Jogo de Aventura 3">
+                    <h3>Aventuras na Ilha Amaldiçoada</h3>
+                    <p>🎲 3-6 jogadores | ⏳ 50 minutos</p>
+                    <p class="preco">R$40,00</p>
+                    <a href="aventura_ania.html" class="botao-alugar">Alugar</a>
+                    <button onclick="addToCart('Aventuras na Ilha Amaldiçoada', 40)">Adicionar ao Carrinho</button>
+
+                </div>
+                <div class="jogo">
+                    <span class="disponivel">Disponível</span>
+                    <img src="imagens/imagens dos jogos/aventura no egito.jpg" alt="Jogo de Aventura 4">
+                    <h3>Uma aventura no Egito</h3>
+                    <p>🎲 2-4 jogadores | ⏳ 30 minutos</p>
+                    <p class="preco">R$30,00</p>
+                    <a href="aventura_uane.html" class="botao-alugar">Alugar</a>
+                    <button onclick="addToCart('Uma aventura no Egito', 30)">Adicionar ao Carrinho</button>
+                </div>
+                <div class="jogo">
+                    <span class="disponivel">Disponível</span>
+                    <img src="imagens/imagens dos jogos/Aventuras Atemporais.jpg" alt="Jogo de Aventura 5">
+                    <h3>Aventuras Atemporais</h3>
+                    <p>🎲 1-4 jogadores | ⏳ 40 minutos</p>
+                    <p class="preco">R$38,00</p>
+                    <a href="aventura_AA.html" class="botao-alugar">Alugar</a>
+                    <button onclick="addToCart('aventuras Atemporais', 38)">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Tabuleiro Encantado - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="_carrinho.js"></script>
+</body>
+</html>

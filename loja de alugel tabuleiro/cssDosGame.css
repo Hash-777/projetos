@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+/* Resetando margens e preenchimento padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container com largura máxima e centralizado */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.parallax{
+    height: 50vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    font-size: 2em;
+    text-shadow: 2px 2px 4px rgb(0,0,0,0.5);
+}
+
+.parallax1 {
+    background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3ov3mdhn57n9KIAeoNeFpCiOUFQqBcajXDkSWQn05oDheQjlTUAo_4QznhnH3POP5cWfpM7Bj1x5EIAKmjhJyJdvaK3RQfBKTAsB0IMOpp1j3eR3OCywjRgX1ZbzxSQh2THRgL5-_iuc/s1600/02730_Aventura+dos+Baloes+DET.png");
+}
+
+.parallax2 {
+    background-image: url("https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/47299/23253153.jpg");
+}
+
+.parallax3 {
+    background-image: url("https://i0.wp.com/brecholudico.com.br/wp-content/uploads/2023/12/Robonson-Crusoe-Jogo-de-Tabuleiro-Conclave-rotated.jpg?fit=1600%2C1200&ssl=1");
+}
+
+.parallax4 {
+    background-image: url("https://img.olx.com.br/images/80/804451557399193.jpg");
+}
+
+.parallax5 {
+    background-image: url("https://m.media-amazon.com/images/I/517iY6-ojTL._BO30,255,255,255_UF900,850_SR1910,1000,0,C_ZA41,500,900,420,420,AmazonEmber,50,4,0,0_PIRIOFIVE-medium,BottomLeft,30,-20_QL100_.jpg");
+}
+
+.parallax6 {
+    background-image: url("https://bclatacado.cdn.magazord.com.br/img/2024/04/produto/7646/jogo-quem-sou-eu.jpg?ims=290x290");
+}
+
+.caption {
+    color: black;
+    background: rgba(112, 86, 47, 0.685); /* Define a cor de fundo com uma opacidade de 47.9% */
+    padding: 1px 10px; /* Adiciona padding ao redor do conteúdo */
+    border-radius: 5px; /* Arredonda os cantos do elemento */
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #333;
+    padding: 20px 0;
+    color: white;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    transition: transform 0.3s ease;
+}
+
+.header .logo h1:hover {
+    transform: scale(1.1);
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #f39c12;
+}
+
+/* Indicando a página ativa */
+.nav ul li a.active {
+    color: #f39c12;
+}
+
+/* Seção de Jogos */
+.categoria-jogos {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.titulo h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000000c0;
+}
+
+#comoJoga, #regras {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+#comoJoga h2, #regras h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+#comoJoga h5, #regras ul {
+    margin-top: 10px;
+}
+
+#regras ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#regras li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+#regras li strong {
+    color: #e67e22;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
